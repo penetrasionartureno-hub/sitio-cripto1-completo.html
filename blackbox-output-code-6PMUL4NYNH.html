@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CriptoMonedas Nicaragüense - Compra y Venta Segura</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; color: #333; }
+        header { background-color: #007bff; color: white; padding: 40px; text-align: center; }
+        header h1 { margin: 0; font-size: 2.5em; }
+        nav { background-color: #0056b3; padding: 10px; text-align: center; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+        nav a:hover { text-decoration: underline; }
+        section { margin: 20px; padding: 20px; background-color: white; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        .servicios { display: flex; flex-wrap: wrap; justify-content: space-around; }
+        .servicio { width: 45%; margin: 10px; padding: 15px; border: 1px solid #ddd; border-radius: 5px; text-align: center; }
+        form { max-width: 500px; margin: 0 auto; }
+        label { display: block; margin-top: 10px; }
+        input, textarea { width: 100%; padding: 8px; margin-top: 5px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        button { background-color: #28a745; color: white; padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer; margin-top: 10px; width: 100%; }
+        button:hover { background-color: #218838; }
+        footer { text-align: center; padding: 20px; background-color: #007bff; color: white; margin-top: 20px; }
+        .aviso { color: red; font-weight: bold; }
+        @media (max-width: 600px) { .servicio { width: 100%; } }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>CriptoMonedas Nicaragüense</h1>
+        <p>Plataforma líder para compra y venta de criptomonedas en Nicaragua. ¡Invierte seguro y fácil!</p>
+    </header>
+    
+    <nav>
+        <a href="#servicios">Servicios</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#acerca">Acerca de</a>
+    </nav>
+    
+    <section id="servicios">
+        <h2>Nuestros Servicios</h2>
+        <div class="servicios">
+            <div class="servicio">
+                <h3>Compra de Criptomonedas</h3>
+                <p>Adquiere Bitcoin, Ethereum, y otras criptos usando córdobas nicaragüenses. Tasas competitivas y transacciones rápidas.</p>
+            </div>
+            <div class="servicio">
+                <h3>Venta de Criptomonedas</h3>
+                <p>Vende tus activos digitales de forma segura. Recibe pagos en efectivo o transferencias bancarias.</p>
+            </div>
+            <div class="servicio">
+                <h3>Asesoría Personalizada</h3>
+                <p>Recibe consejos sobre inversiones en cripto, tendencias del mercado y estrategias para maximizar ganancias.</p>
+            </div>
+            <div class="servicio">
+                <h3>Wallet Seguro</h3>
+                <p>Almacena tus criptos en wallets protegidas con encriptación de nivel bancario.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section id="contacto">
+        <h2>Contáctanos</h2>
+        <p>¿Listo para comprar o vender? ¡Hablemos!</p>
+        <p><strong>Teléfono:</strong> 57222615</p>
+        <p><strong>Email:</strong> info@criptonicaragua.com</p>
+        <p><strong>Dirección:</strong> Managua, Nicaragua (ejemplo)</p>
+        
+        <h3>Envía tu Consulta</h3>
+        <form id="contactForm" action="#" method="post">
+            <label for="nombre">Nombre Completo:</label>
+            <input type="text" id="nombre" name="nombre" required>
+            
+            <label for="email">Correo Electrónico:</label>
+            <input type="email" id="email" name="email" required>
+            
+            <label for="telefono">Teléfono:</label>
+            <input type="tel" id="telefono" name="telefono">
+            
+            <label for="mensaje">Mensaje (detalla tu consulta sobre compra/venta):</label>
+            <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+            
+            <button type="submit">Enviar Mensaje</button>
+        </form>
+    </section>
+    
+    <section id="acerca">
+        <h2>Acerca de Nosotros</h2>
+        <p>Somos una plataforma dedicada a facilitar el acceso a criptomonedas en Nicaragua, con años de experiencia en el mercado. Nuestro compromiso es la seguridad, transparencia y educación financiera.</p>
+        <p class="aviso">Aviso Legal: Las criptomonedas son inversiones de alto riesgo. No somos responsables de pérdidas. Consulta regulaciones locales antes de invertir. Este sitio es un ejemplo; no procesa transacciones reales.</p>
+    </section>
+    
+    <footer>
+        <p>&copy; 2023 CriptoMonedas Nicaragüense. Todos los derechos reservados. Diseñado para usuarios nicaragüenses.</p>
+    </footer>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            
+            const nombre = document.getElementById('nombre').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const mensaje = document.getElementById('mensaje').value.trim();
+            
+            if (!nombre || !email || !mensaje) {
+                alert('Por favor, completa todos los campos obligatorios.');
+                return;
+            }
+            
+            alert('¡Mensaje enviado exitosamente! (Esto es una simulación. En un sitio real, se enviaría por email.)');
+            
+            this.reset();
+        });
+    </script>
+</body>
+</html>
